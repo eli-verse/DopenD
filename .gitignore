@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.vite/
+.DS_Store
+*.log
+*.tar
+*.zip
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+qa/
+design-qa.md
+AGENTS.md
+.openai/*
+!.openai/hosting.json
+.sites-runtime/
